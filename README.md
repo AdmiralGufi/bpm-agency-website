@@ -1,6 +1,32 @@
-# BPM Agency Website
+# 🌟 BPM Agency - Профессиональный сайт брендингового агентства
 
-Профессиональный одностраничный сайт для брендингового агентства BPM Agency.
+![BPM Agency](https://img.shields.io/badge/Status-Ready%20to%20Deploy-brightgreen)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+
+## 🚀 Быстрый старт
+
+### Посмотреть сайт
+- **GitHub Pages**: `https://ваш-логин.github.io/bpm-agency-website`
+- **Локально**: Откройте `index.html` в браузере
+
+### Развертывание на GitHub Pages
+1. Откройте **Settings** → **Pages**
+2. В **Source** выберите **Deploy from a branch**
+3. Выберите ветку **main**
+4. Нажмите **Save**
+5. Ваш сайт будет доступен через несколько минут!
+
+## ✨ Особенности
+
+- 📱 **Полностью адаптивный дизайн**
+- 🎨 **Современный UI с Tailwind CSS**
+- 📧 **Рабочая форма обратной связи**
+- ⚡ **Быстрая загрузка**
+- 🔍 **SEO оптимизация**
+- 📊 **Готов для аналитики**
 
 ## 🚀 Быстрое развертывание
 
