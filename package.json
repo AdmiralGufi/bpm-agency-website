@@ -1,0 +1,32 @@
+{
+  "name": "bpm-agency-website",
+  "version": "1.0.0",
+  "description": "Профессиональный одностраничный сайт для брендингового агентства BPM Agency",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "build": "npm run minify",
+    "minify": "npx html-minifier --input-dir . --output-dir dist --file-ext html --remove-comments --remove-empty-attributes --remove-redundant-attributes --collapse-whitespace",
+    "deploy:netlify": "npx netlify deploy --prod --dir .",
+    "deploy:surge": "npx surge . --domain bpm-agency.surge.sh"
+  },
+  "keywords": [
+    "landing-page",
+    "branding",
+    "marketing",
+    "agency",
+    "tailwind",
+    "responsive"
+  ],
+  "author": "BPM Agency",
+  "license": "MIT",
+  "devDependencies": {
+    "html-minifier": "^4.0.0",
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/bpm-agency-website.git"
+  },
+  "homepage": "https://YOUR_USERNAME.github.io/bpm-agency-website"
+}

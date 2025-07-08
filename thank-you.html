@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спасибо за обращение - BPM Agency</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#073B4C',
+                        'primary-blue': '#118AB2',
+                        'accent-teal': '#06D6A0',
+                        'accent-yellow': '#FFD166',
+                        'accent-coral': '#FF6B6B',
+                        'bg-light': '#F8F9FA'
+                    },
+                    fontFamily: {
+                        'sans': ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #073B4C 0%, #118AB2 100%);
+        }
+        
+        .bounce-in {
+            animation: bounceIn 1s ease-out;
+        }
+        
+        @keyframes bounceIn {
+            0% {
+                transform: scale(0.3);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-bg-light min-h-screen flex items-center justify-center">
+    <div class="container mx-auto px-4 py-20">
+        <div class="max-w-2xl mx-auto text-center">
+            <div class="bg-white rounded-lg shadow-xl p-12 bounce-in">
+                <div class="text-6xl text-accent-teal mb-6">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                
+                <h1 class="text-3xl md:text-4xl font-bold text-primary-dark mb-6">
+                    Спасибо за обращение!
+                </h1>
+                
+                <p class="text-lg text-gray-600 mb-8">
+                    Ваша заявка успешно отправлена. Наш менеджер свяжется с вами в течение 
+                    <span class="font-semibold text-primary-blue">30 минут</span> в рабочее время.
+                </p>
+                
+                <div class="bg-bg-light rounded-lg p-6 mb-8">
+                    <h3 class="font-semibold text-primary-dark mb-4">Что происходит дальше?</h3>
+                    <div class="space-y-3 text-left">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent-teal rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white text-sm font-bold">1</span>
+                            </div>
+                            <span>Менеджер перезвонит для уточнения деталей</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent-teal rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white text-sm font-bold">2</span>
+                            </div>
+                            <span>Проведем бесплатную консультацию</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-accent-teal rounded-full flex items-center justify-center mr-3">
+                                <span class="text-white text-sm font-bold">3</span>
+                            </div>
+                            <span>Подготовим индивидуальное предложение</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <a href="index.html" 
+                        class="inline-block bg-primary-blue hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 mr-4">
+                        Вернуться на главную
+                    </a>
+                    
+                    <div class="text-sm text-gray-500">
+                        Есть срочные вопросы? Звоните: 
+                        <a href="tel:+79991234567" class="text-primary-blue hover:underline">
+                            +7 (999) 123-45-67
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</body>
+</html>

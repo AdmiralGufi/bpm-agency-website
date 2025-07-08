@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPM Agency - Комплексные решения для роста вашего бренда</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#073B4C',
+                        'primary-blue': '#118AB2',
+                        'accent-teal': '#06D6A0',
+                        'accent-yellow': '#FFD166',
+                        'accent-coral': '#FF6B6B',
+                        'bg-light': '#F8F9FA'
+                    },
+                    fontFamily: {
+                        'sans': ['Montserrat', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #073B4C 0%, #118AB2 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .table-responsive {
+            overflow-x: auto;
+        }
+        
+        @media (max-width: 768px) {
+            .table-responsive table {
+                font-size: 0.875rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-bg-light">
+    
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 fade-in leading-tight">
+                BPM Agency: Комплексные решения для роста вашего бренда
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 fade-in max-w-4xl mx-auto opacity-90">
+                Мы создаем бренды, которые любят, и запускаем маркетинговые кампании, которые приносят результат.
+            </p>
+            <button onclick="scrollToSection('contact')" class="bg-accent-coral hover:bg-red-500 text-white font-semibold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 fade-in shadow-lg">
+                Обсудить проект
+            </button>
+        </div>
+        
+        <!-- Decorative elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 bg-accent-teal opacity-20 rounded-full animate-pulse"></div>
+        <div class="absolute bottom-20 right-10 w-32 h-32 bg-accent-yellow opacity-20 rounded-full animate-pulse"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-primary-dark fade-in">
+                Наши услуги
+            </h2>
+            
+            <!-- Брендинг и стратегия -->
+            <div class="mb-16 fade-in">
+                <h3 class="text-2xl md:text-3xl font-semibold mb-8 text-primary-blue text-center">
+                    Брендинг и Стратегия: Фундамент вашего успеха
+                </h3>
+                <div class="table-responsive">
+                    <table class="w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                        <thead class="bg-primary-dark text-white">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-semibold">Услуга</th>
+                                <th class="px-6 py-4 text-left font-semibold">Описание</th>
+                                <th class="px-6 py-4 text-left font-semibold">Результат для вас</th>
+                                <th class="px-6 py-4 text-left font-semibold">Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Аудит бренда</td>
+                                <td class="px-6 py-4">Глубокий анализ вашего бренда, рынка, конкурентов и аудитории.</td>
+                                <td class="px-6 py-4">Четкое понимание текущей ситуации и пошаговый план действий.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 80 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Бренд-платформа</td>
+                                <td class="px-6 py-4">Формулируем идеологию вашего бренда: миссию, ценности, характер.</td>
+                                <td class="px-6 py-4">Идеологическое ядро бренда, основа для всех коммуникаций.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 120 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Нейминг</td>
+                                <td class="px-6 py-4">Разработка яркого, запоминающегося и юридически защищенного имени.</td>
+                                <td class="px-6 py-4">3-5 уникальных вариантов имени с проверкой на охраноспособность.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 120 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Позиционирование</td>
+                                <td class="px-6 py-4">Находим уникальное место для вашего бренда в сознании потребителей.</td>
+                                <td class="px-6 py-4">Ключевая идея и система сообщений для отстройки от конкурентов.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 300 000 руб.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Бренд-стратегия</td>
+                                <td class="px-6 py-4">Разработка комплексного "генерального плана" развития бренда.</td>
+                                <td class="px-6 py-4">Полный пакет документов и путеводитель к лидерству на рынке.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 1 500 000 руб.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Дизайн и креатив -->
+            <div class="mb-16 fade-in">
+                <h3 class="text-2xl md:text-3xl font-semibold mb-8 text-primary-blue text-center">
+                    Дизайн и Креатив: Лицо вашего бренда
+                </h3>
+                <div class="table-responsive">
+                    <table class="w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                        <thead class="bg-primary-dark text-white">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-semibold">Услуга</th>
+                                <th class="px-6 py-4 text-left font-semibold">Описание</th>
+                                <th class="px-6 py-4 text-left font-semibold">Результат для вас</th>
+                                <th class="px-6 py-4 text-left font-semibold">Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Логотип</td>
+                                <td class="px-6 py-4">Создание уникального и выразительного визуального символа бренда.</td>
+                                <td class="px-6 py-4">Профессиональный логотип в нескольких форматах и права на него.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 60 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Фирменный стиль</td>
+                                <td class="px-6 py-4">Разработка полной системы визуальной идентификации.</td>
+                                <td class="px-6 py-4">Готовый набор дизайн-стандартов и руководство по их использованию.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 120 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Дизайн упаковки</td>
+                                <td class="px-6 py-4">Создание дизайна, который выделяет товар на полке.</td>
+                                <td class="px-6 py-4">Яркая, привлекательная упаковка, готовая к производству.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 260 000 руб.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Дизайн сайтов</td>
+                                <td class="px-6 py-4">Проектирование красивых и удобных интерфейсов (UX/UI).</td>
+                                <td class="px-6 py-4">Современный, адаптивный дизайн для конверсии посетителей.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 150 000 руб.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Digital-маркетинг -->
+            <div class="mb-16 fade-in">
+                <h3 class="text-2xl md:text-3xl font-semibold mb-8 text-primary-blue text-center">
+                    Digital-маркетинг и Продвижение
+                </h3>
+                <div class="table-responsive">
+                    <table class="w-full bg-white rounded-lg shadow-lg overflow-hidden">
+                        <thead class="bg-primary-dark text-white">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-semibold">Услуга</th>
+                                <th class="px-6 py-4 text-left font-semibold">Описание</th>
+                                <th class="px-6 py-4 text-left font-semibold">Инструменты</th>
+                                <th class="px-6 py-4 text-left font-semibold">Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">Performance-маркетинг</td>
+                                <td class="px-6 py-4">Реклама, нацеленная на результат: клики, заявки, продажи.</td>
+                                <td class="px-6 py-4">Яндекс.Директ, Google Ads, ретаргетинг.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от 200 000 руб.</td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">SEO-продвижение</td>
+                                <td class="px-6 py-4">Вывод сайта на первые позиции в поиске Яндекса и Google.</td>
+                                <td class="px-6 py-4">Сбор семантики, оптимизация, контент.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">Индивидуально</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="px-6 py-4 font-medium text-primary-dark">SMM</td>
+                                <td class="px-6 py-4">Продвижение бренда в социальных сетях.</td>
+                                <td class="px-6 py-4">Контент, таргетинг, работа с блогерами.</td>
+                                <td class="px-6 py-4 font-semibold text-primary-blue">от $500/мес</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- SMM Packages -->
+            <div class="fade-in">
+                <h3 class="text-2xl md:text-3xl font-semibold mb-12 text-primary-blue text-center">
+                    Готовые пакеты SMM
+                </h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Basic Package -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover border-2 border-gray-200">
+                        <div class="text-center">
+                            <h4 class="text-xl font-semibold mb-4 text-primary-dark">SMM "Базовый"</h4>
+                            <div class="text-3xl font-bold text-primary-blue mb-6">$500<span class="text-lg font-normal">/мес</span></div>
+                            <ul class="text-left space-y-3 mb-8">
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>12 постов</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Сторис</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Дизайн</li>
+                            </ul>
+                            <button class="w-full bg-primary-blue hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                                Выбрать пакет
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Popular Package -->
+                    <div class="bg-white rounded-lg shadow-xl p-8 card-hover border-2 border-accent-coral relative transform scale-105">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                            <span class="bg-accent-coral text-white px-6 py-2 rounded-full font-semibold text-sm">
+                                Популярный выбор
+                            </span>
+                        </div>
+                        <div class="text-center">
+                            <h4 class="text-xl font-semibold mb-4 text-primary-dark">Таргет + SMM</h4>
+                            <div class="text-3xl font-bold text-accent-coral mb-6">$1000<span class="text-lg font-normal">/мес</span></div>
+                            <ul class="text-left space-y-3 mb-8">
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Полное ведение</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Реклама</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Креативы</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>5 видео</li>
+                            </ul>
+                            <button class="w-full bg-accent-coral hover:bg-red-500 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                                Выбрать пакет
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Premium Package -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover border-2 border-gray-200">
+                        <div class="text-center">
+                            <h4 class="text-xl font-semibold mb-4 text-primary-dark">Маркетинг "Под ключ"</h4>
+                            <div class="text-3xl font-bold text-primary-blue mb-6">от $1500<span class="text-lg font-normal">/мес</span></div>
+                            <ul class="text-left space-y-3 mb-8">
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Стратегия</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Ведение</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Реклама</li>
+                                <li class="flex items-center"><i class="fas fa-check text-accent-teal mr-3"></i>Дизайн</li>
+                            </ul>
+                            <button class="w-full bg-primary-blue hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                                Выбрать пакет
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-bg-light">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-primary-dark fade-in">
+                    Свяжитесь с нами
+                </h2>
+                
+                <div class="bg-white rounded-lg shadow-xl p-8 md:p-12 fade-in">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-primary-dark mb-2">Ваше имя *</label>
+                                <input type="text" id="name" name="name" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent transition duration-300">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-primary-dark mb-2">Ваш телефон</label>
+                                <input type="tel" id="phone" name="phone"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent transition duration-300">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-primary-dark mb-2">Ваш Email *</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent transition duration-300">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-primary-dark mb-2">Ваше сообщение</label>
+                            <textarea id="message" name="message" rows="5"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-blue focus:border-transparent transition duration-300 resize-vertical"></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" 
+                                class="bg-primary-blue hover:bg-blue-600 text-white font-semibold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 shadow-lg">
+                                Отправить
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Контакты</h3>
+                    <p class="mb-2">123456, Город, Улица, Дом 1</p>
+                    <p class="mb-2">+7 (999) 123-45-67</p>
+                    <p>hello@bpm.agency</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Социальные сети</h3>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="text-accent-teal hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-accent-teal hover:text-white transition duration-300">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-accent-teal hover:text-white transition duration-300">
+                            <i class="fab fa-telegram-plane text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">BPM Agency</h3>
+                    <p class="text-gray-300">Комплексные решения для роста вашего бренда</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2024 BPM Agency. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Fade in animation on scroll
+        function handleScrollAnimations() {
+            const elements = document.querySelectorAll('.fade-in');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        // Form validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            
+            if (!name) {
+                alert('Пожалуйста, введите ваше имя');
+                return;
+            }
+            
+            if (!email) {
+                alert('Пожалуйста, введите ваш email');
+                return;
+            }
+            
+            if (!emailRegex.test(email)) {
+                alert('Пожалуйста, введите корректный email адрес');
+                return;
+            }
+            
+            // Success message
+            alert('Спасибо за обращение! Мы свяжемся с вами в ближайшее время.');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Initialize animations
+        window.addEventListener('scroll', handleScrollAnimations);
+        window.addEventListener('load', handleScrollAnimations);
+        
+        // Initial load animations
+        setTimeout(() => {
+            const heroElements = document.querySelectorAll('.fade-in');
+            heroElements.forEach((element, index) => {
+                setTimeout(() => {
+                    element.classList.add('visible');
+                }, index * 200);
+            });
+        }, 300);
+    </script>
+</body>
+</html>
