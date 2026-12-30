@@ -21,7 +21,7 @@
   "author": "BPM Agency",
   "license": "MIT",
   "devDependencies": {
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.7.0",
     "http-server": "^14.1.1"
   },
   "repository": {
